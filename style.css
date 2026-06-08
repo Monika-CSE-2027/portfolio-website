@@ -1,0 +1,105 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f9f6f8;
+color:#333;
+}
+
+nav{
+background:linear-gradient(135deg,#7a0f6f,#5e0b87);
+padding:18px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+}
+
+.container{
+width:85%;
+margin:auto;
+padding:50px 0;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(122,15,111,.15);
+margin-top:20px;
+}
+
+h1,h2{
+color:#7a0f6f;
+margin-bottom:20px;
+}
+
+.hero{
+text-align:center;
+padding:100px 20px;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero h3{
+color:#5e0b87;
+margin-bottom:15px;
+}
+
+.project{
+background:white;
+padding:25px;
+margin:20px 0;
+border-left:8px solid #7a0f6f;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.skill{
+margin-bottom:20px;
+}
+
+.skill-bar{
+height:18px;
+background:#ddd;
+border-radius:20px;
+overflow:hidden;
+}
+
+.skill-fill{
+height:100%;
+background:linear-gradient(90deg,#7a0f6f,#a020f0);
+}
+
+footer{
+    background:#7a0f6f;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:200px;
+}
